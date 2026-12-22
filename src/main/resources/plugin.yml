@@ -1,0 +1,16 @@
+name: Grinch
+main: pl.grinch.GrinchPlugin
+version: 2.0.0
+api-version: '1.21'
+description: Swiateczny event - Grinch, Mikolaj, stragan i stol na prezenty (display entities + resource pack)
+commands:
+  grinch:
+    description: Zarzadzanie figurami swiatecznymi
+    usage: /grinch help
+    aliases: [grincz, xmas, swieta, figura]
+permissions:
+  grinch.admin:
+    default: op
+  grinch.bypass:
+    description: Mozna podchodzic do figur (nie jest odpychany)
+    default: false

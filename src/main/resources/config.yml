@@ -1,0 +1,9 @@
+# Wysylanie resource packa graczom po wejsciu (wrzuc GrinchPack.zip na hosting i wpisz link)
+send-on-join: true
+pack-url: ""
+pack-sha1: ""
+# Jesli Grinch patrzy "tylem", wpisz 180
+model-yaw-offset: 0
+
+# Maksymalna liczba rownoczesnych animacji otwierania skrzynek
+max-shows: 6
